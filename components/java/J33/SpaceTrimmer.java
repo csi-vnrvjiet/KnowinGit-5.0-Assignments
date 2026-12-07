@@ -4,8 +4,16 @@ public class SpaceTrimmer {
             return "";
         }
 
-        int start = (input.charAt(0) == ' ') ? 1 : 0;
-        int end = (input.charAt(input.length() - 1) == ' ') ? input.length() - 2 : input.length() - 1;
+        int start = 0;
+        int end = input.length() - 1;
+
+        while (start <= end && input.charAt(start) == ' ') {
+            start++;
+        }
+
+        while (end >= start && input.charAt(end) == ' ') {
+            end--;
+        }
 
         if (start > end) {
             return "";
