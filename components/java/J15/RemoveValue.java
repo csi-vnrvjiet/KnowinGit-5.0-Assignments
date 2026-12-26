@@ -5,10 +5,9 @@ public class RemoveValue {
         }
 
         int writeIdx = 0;
+
         for (int i = 0; i < count; i++) {
-            if (array[i] == target) {
-                i++;
-            } else {
+            if (array[i] != target) {
                 array[writeIdx++] = array[i];
             }
         }
